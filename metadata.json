@@ -1,0 +1,6 @@
+{
+  "name": "Buscador de Estilos de Diapositivas",
+  "description": "Buscador inteligente de prompts de estilos de diapositivas con inteligencia artificial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
